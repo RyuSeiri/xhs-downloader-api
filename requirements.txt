@@ -1,0 +1,12 @@
+# 核心依赖（Python 3.10+）
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.9,<3.0
+pydantic-settings>=2.6,<3.0
+httpx>=0.28,<1.0
+aiofiles>=24.1.0
+python-dotenv>=1.0.1
+
+# 可选：浏览器兜底抓取与 Cookie 自动刷新
+# 安装依赖后还需执行: python -m playwright install chromium
+playwright>=1.40.0

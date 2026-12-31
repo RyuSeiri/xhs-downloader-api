@@ -1,0 +1,25 @@
+## 🚀 3秒启动（Python 3.10+）
+
+**Windows:**
+```bash
+start.bat
+```
+
+**Linux/Mac:**
+```bash
+bash start.sh
+```
+
+**手动:**
+```bash
+pip install -r requirements.txt
+python run_waitress.py
+```
+
+**推荐：生成可自动刷新的登录 Cookie（需先 pip install playwright && python -m playwright install chromium）**
+```bash
+python scripts/browser_login.py
+```
+
+启动后访问: http://127.0.0.1:5556/docs
+详细说明见 README.md（Cookie 池、错误码、长期稳定运行建议）。
